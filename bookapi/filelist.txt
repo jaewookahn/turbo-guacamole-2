@@ -1,0 +1,9 @@
+total 10136
+-rw-r--r--@ 1 codex  staff     2384 Aug 20 12:22 aladin-xml.py
+-rw-r--r--@ 1 codex  staff     1148 Aug 20 12:35 aladin.py
+-rw-r--r--@ 1 codex  staff     1794 May 24 19:28 daum.py
+-rw-r--r--  1 codex  staff        0 Aug 21 14:31 filelist.txt
+-rw-r--r--@ 1 codex  staff     1215 May 24 19:15 naversearch.py
+-rw-r--r--@ 1 codex  staff      960 May 24 18:58 openapi.py
+-rw-r--r--  1 codex  staff     1075 May 24 19:00 openapi3.py
+-rw-r--r--@ 1 codex  staff  5163094 Feb 29 13:46 알라딘 Open API 매뉴얼.pdf
