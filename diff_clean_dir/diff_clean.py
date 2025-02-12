@@ -25,7 +25,9 @@ def md5sum(file_path):
     return hash_md5.hexdigest()
 
 def compare_and_delete(dir_a, dir_b, dryrun=True):
-    print(f'dryrun: {dryrun} {dir_a} {dir_b}')
+    msg = f'dryrun: {dryrun} {dir_a} {dir_b}'
+    print(msg)
+    logging.info(msg)
     """Compare files in dir_a with corresponding files in dir_b and delete if identical."""
     all_files = []
     deleted_count = 0
@@ -35,20 +37,23 @@ def compare_and_delete(dir_a, dir_b, dryrun=True):
     
     with tqdm(total=len(all_files), desc="Processing files", unit="file") as pbar:
         for file_a in all_files:
+            if file_a.endswith('.DS_Store'):
+                continue
             rel_path = os.path.relpath(file_a, dir_a)
             file_b = os.path.join(dir_b, rel_path)
 
             if os.path.exists(file_b) and os.path.isfile(file_b):
-                if md5sum(file_a) == md5sum(file_b):
-                    logging.info(f"Identical file found: {file_a}")
+                src_md5sum = md5sum(file_a)
+                if src_md5sum == md5sum(file_b):
+                    logging.info(f"Identical file found: {file_a} src_md5sum:{src_md5sum}")
+                    logging.info(f"Deleting identical file: {file_a}")
                     if not dryrun:
-                        logging.info(f"Deleting identical file: {file_a}")
                         os.remove(file_a)
                         deleted_count += 1
                 else:
-                    logging.info(f"Checksum error: {file_a} {file_b}")
+                    logging.error(f"Checksum error: {file_a} {file_b}")
             else:
-                logging.info(f"File not exist {file_b}")
+                logging.error(f"File not exist {file_b}")
 
             pbar.set_postfix(deleted=deleted_count)
             pbar.update(1)
