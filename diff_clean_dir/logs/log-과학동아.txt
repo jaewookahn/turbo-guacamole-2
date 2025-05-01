@@ -1,0 +1,16 @@
+2025-02-12 17:25:23,871 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2000.zip
+2025-02-12 17:25:23,871 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2000.zip
+2025-02-12 17:25:26,145 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2002.zip
+2025-02-12 17:25:26,145 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2002.zip
+2025-02-12 17:25:30,008 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2008.zip
+2025-02-12 17:25:30,008 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2008.zip
+2025-02-12 17:25:37,219 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2010.zip
+2025-02-12 17:25:37,219 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2010.zip
+2025-02-12 17:25:45,129 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2011.zip
+2025-02-12 17:25:45,129 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2011.zip
+2025-02-12 17:25:49,644 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2014.zip
+2025-02-12 17:25:49,644 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2014.zip
+2025-02-12 17:25:55,057 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2017.zip
+2025-02-12 17:25:55,057 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2017.zip
+2025-02-12 17:26:00,243 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2019.zip
+2025-02-12 17:26:00,243 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/과학동아/2019.zip

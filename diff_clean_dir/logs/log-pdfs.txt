@@ -1,0 +1,38 @@
+2025-02-12 00:26:14,310 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/(一般書籍) [Richard Dawkins] The God Delusion.pdf
+2025-02-12 00:26:18,858 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/02.pdf
+2025-02-12 00:26:20,653 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/1등엄마의_맛있는_에어프라이어_레시피@ls.pdf
+2025-02-12 00:26:22,004 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[(보담)김보람]하루 한 장 아이패드 드로잉.pdf
+2025-02-12 00:26:22,660 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[강지수 저] 탐나는 술 안주 (공금!개인소장만!).PDF
+2025-02-12 00:26:26,322 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[개인소장공유금지요게금지][박시백] 친일파 열전.pdf
+2025-02-12 00:26:26,430 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[공금요게]오십에 읽는 논어.pdf
+2025-02-12 00:26:26,507 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[공금요게x]이와타씨에게 묻다.pdf
+2025-02-12 00:26:26,686 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[그레임 맥레이 버넷] 블러디 프로젝트.pdf
+2025-02-12 00:26:27,044 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[김성완 외 5인] 게임 프로그래머로 산다는 것.pdf
+2025-02-12 00:26:27,312 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[김수헌, 이재홍] 하마터면 회계를 모르고 일할 뻔했다.pdf
+2025-02-12 00:26:27,442 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[나카마치 신] 천계살의.pdf
+2025-02-12 00:26:27,528 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[나카야마 시치리] 시즈카 할머니와 휠체어 탐정.pdf
+2025-02-12 00:26:27,655 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[로빈 스턴]그것은 사랑이 아니다(공금).pdf
+2025-02-12 00:26:27,765 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[로지 월쉬] 전화하지 않는 남자 사랑에 빠진 여자.pdf
+2025-02-12 00:26:27,931 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[마이클 코넬리] 배심원단.pdf
+2025-02-12 00:26:28,069 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[마크 설리번] 진홍빛 하늘 아래.pdf
+2025-02-12 00:26:28,202 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[박형준] BTS 마케팅.pdf
+2025-02-12 00:26:28,659 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[반 다인] 벤슨살인사건.pdf
+2025-02-12 00:26:28,907 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[베타홈 요리 교실] 매일 맛있는 한끼 일본 가정식.pdf
+2025-02-12 00:26:28,963 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[셀레스트 응] 내가 너에게 절대로 말하지 않는 것들.pdf
+2025-02-12 00:26:29,021 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[아가와 다이주] 첫차의 애프터 파이브.pdf
+2025-02-12 00:26:29,681 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[야마사키 도요코] 불모지대 1 운명.pdf
+2025-02-12 00:26:30,141 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[야마사키 도요코] 불모지대 2 풍운.pdf
+2025-02-12 00:26:30,626 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[야마사키 도요코] 불모지대 3 도전.pdf
+2025-02-12 00:26:31,144 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[pdfs]/[야마사키 도요코] 불모지대 4 암투.pdf
+2025-02-12 00:27:21,587 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/[엘러리 퀸] 재앙의 거리.epub
+2025-02-12 00:27:21,617 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/아서 코난 도일-01. 보헤미아의 스캔들 (수정판) Ver1.0.epub
+2025-02-12 00:27:21,648 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-02. 빨간머리 연맹 (수정판) Ver1.0.epub
+2025-02-12 00:27:23,769 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-빨간머리 연맹.rar
+2025-02-12 00:27:23,797 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건 (수정판) Ver1.0.epub
+2025-02-12 00:27:24,602 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건.mp3
+2025-02-12 00:28:25,665 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/[엘러리 퀸] 재앙의 거리.epub
+2025-02-12 00:28:25,671 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/아서 코난 도일-01. 보헤미아의 스캔들 (수정판) Ver1.0.epub
+2025-02-12 00:28:25,676 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-02. 빨간머리 연맹 (수정판) Ver1.0.epub
+2025-02-12 00:28:26,176 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-빨간머리 연맹.rar
+2025-02-12 00:28:26,183 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건 (수정판) Ver1.0.epub
+2025-02-12 00:28:26,372 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건.mp3

@@ -1,0 +1,8 @@
+2025-02-12 00:32:12,602 - INFO - Checksum error: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/.DS_Store /Volumes/Mega Archive/[carmen]/.DS_Store
+2025-02-12 00:32:12,609 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/[엘러리 퀸] 재앙의 거리.epub
+2025-02-12 00:32:12,613 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/test.txt
+2025-02-12 00:32:12,619 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/아서 코난 도일-01. 보헤미아의 스캔들 (수정판) Ver1.0.epub
+2025-02-12 00:32:12,624 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-02. 빨간머리 연맹 (수정판) Ver1.0.epub
+2025-02-12 00:32:13,117 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-빨간머리 연맹.rar
+2025-02-12 00:32:13,124 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건 (수정판) Ver1.0.epub
+2025-02-12 00:32:13,302 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건.mp3

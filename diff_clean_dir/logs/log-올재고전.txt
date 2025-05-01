@@ -1,0 +1,111 @@
+2025-02-12 17:49:18,764 - INFO - dryrun: False /Volumes/Macintosh HD/Mega-TC-archive/올재고전 /Volumes/Mega Archive/올재고전
+2025-02-12 17:49:18,906 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/10군주론.pdf src_md5sum:3c5ddab50d02bf733c8d9bcc2019cede
+2025-02-12 17:49:18,906 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/10군주론.pdf
+2025-02-12 17:49:19,019 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/14채근담.pdf src_md5sum:51b75a8e03f35b99c6db5d1d1a5ce527
+2025-02-12 17:49:19,019 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/14채근담.pdf
+2025-02-12 17:49:19,096 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/15짜라투스트라.pdf src_md5sum:f22e917cdc544b4a343588957b444ce6
+2025-02-12 17:49:19,096 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/15짜라투스트라.pdf
+2025-02-12 17:49:19,163 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/16천로역경.pdf src_md5sum:e4cc492ed9be600af5de226d7a47c467
+2025-02-12 17:49:19,163 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/16천로역경.pdf
+2025-02-12 17:49:19,241 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/17조선경국전.pdf src_md5sum:6db374dac7b796cc0f6e26eeee18f4b1
+2025-02-12 17:49:19,242 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/17조선경국전.pdf
+2025-02-12 17:49:19,337 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/1한글논어.pdf src_md5sum:5aa5d743bbcece4ec8c6c74a97c38e5c
+2025-02-12 17:49:19,337 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/1한글논어.pdf
+2025-02-12 17:49:19,475 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/20꿈의해석.pdf src_md5sum:e30a256875a82aacd2484ed8a5234c27
+2025-02-12 17:49:19,475 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/20꿈의해석.pdf
+2025-02-12 17:49:19,592 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/21명심보감.pdf src_md5sum:6de106b99fd28e813c118d7b61783454
+2025-02-12 17:49:19,592 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/21명심보감.pdf
+2025-02-12 17:49:19,677 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/22서경.pdf src_md5sum:4cbbdc687f0dfe1c1fac01458b574eeb
+2025-02-12 17:49:19,678 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/22서경.pdf
+2025-02-12 17:49:19,756 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/23사회계약론.pdf src_md5sum:f4cc58c0ad771eba4ceb1bf23f166654
+2025-02-12 17:49:19,756 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/23사회계약론.pdf
+2025-02-12 17:49:19,842 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/24명상록.pdf src_md5sum:825b294d814ba6aa74ff4225768c6593
+2025-02-12 17:49:19,842 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/24명상록.pdf
+2025-02-12 17:49:19,925 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/25택리지.pdf src_md5sum:3752412d0040256fd04e1d50b3a3c12e
+2025-02-12 17:49:19,925 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/25택리지.pdf
+2025-02-12 17:49:20,067 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/26열하일기1.pdf src_md5sum:c2c9812a5033cc22afad49c78a1e15ed
+2025-02-12 17:49:20,068 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/26열하일기1.pdf
+2025-02-12 17:49:20,213 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/27열하일기2.pdf src_md5sum:f2ed20852b0657fabaa4f3051ba9be1a
+2025-02-12 17:49:20,214 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/27열하일기2.pdf
+2025-02-12 17:49:20,281 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/28햄릿.pdf src_md5sum:fc918795a46eed2b58b82505997bc270
+2025-02-12 17:49:20,282 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/28햄릿.pdf
+2025-02-12 17:49:20,342 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/29유혹자의일기.pdf src_md5sum:4235d1b56641601221116b871e45b008
+2025-02-12 17:49:20,342 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/29유혹자의일기.pdf
+2025-02-12 17:49:20,430 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/2국가.pdf src_md5sum:9edb9dc63702dd986a3618607cba60d3
+2025-02-12 17:49:20,431 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/2국가.pdf
+2025-02-12 17:49:20,542 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/30에밀.pdf src_md5sum:f950173f40c9c5e1ce4ebb5f0976b366
+2025-02-12 17:49:20,543 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/30에밀.pdf
+2025-02-12 17:49:20,634 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/31땅의양식.pdf src_md5sum:cfd368b375af901211db7ac15a3e9d46
+2025-02-12 17:49:20,634 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/31땅의양식.pdf
+2025-02-12 17:49:20,727 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/32격몽요결.pdf src_md5sum:33b82d30d3a9e29c9bece623bde62b65
+2025-02-12 17:49:20,727 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/32격몽요결.pdf
+2025-02-12 17:49:21,884 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/33훈민정음통사.pdf src_md5sum:ba84ab427002295066eec9ca97a86a5c
+2025-02-12 17:49:21,884 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/33훈민정음통사.pdf
+2025-02-12 17:49:21,952 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/34방법서설.pdf src_md5sum:33f4c0c9105ec069ce969707fd3ecd9b
+2025-02-12 17:49:21,952 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/34방법서설.pdf
+2025-02-12 17:49:22,036 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/35리바이어던.pdf src_md5sum:3dff3903d2d6d9e5d6fcaa0a7abaea78
+2025-02-12 17:49:22,036 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/35리바이어던.pdf
+2025-02-12 17:49:22,125 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/36역옹패설.pdf src_md5sum:b94024ac5533535e1cdfc949be0810ae
+2025-02-12 17:49:22,125 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/36역옹패설.pdf
+2025-02-12 17:49:22,230 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/37유리알유희.pdf src_md5sum:909bced37aefbc16a050782ddf8ca796
+2025-02-12 17:49:22,231 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/37유리알유희.pdf
+2025-02-12 17:49:22,336 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/38국부론1.pdf src_md5sum:008809244c3408aecacdb95e3d9e1317
+2025-02-12 17:49:22,336 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/38국부론1.pdf
+2025-02-12 17:49:22,445 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/39국부론2.pdf src_md5sum:63341e9ab279584b01522906bddc2bdd
+2025-02-12 17:49:22,445 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/39국부론2.pdf
+2025-02-12 17:49:22,513 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/3정치학.pdf src_md5sum:43470541f137112f1e2b395e9e2469c9
+2025-02-12 17:49:22,513 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/3정치학.pdf
+2025-02-12 17:49:22,604 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/40도덕경.pdf src_md5sum:55d6a9f0ca769fbc7ed3d9577e6aeeb6
+2025-02-12 17:49:22,604 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/40도덕경.pdf
+2025-02-12 17:49:22,669 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/41마음.pdf src_md5sum:bfdbf1f7f93c53ea8feebf0adef357bc
+2025-02-12 17:49:22,669 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/41마음.pdf
+2025-02-12 17:49:22,766 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/46난중일기.pdf src_md5sum:5af1c85028cc82dcc80c139fe83b9d64
+2025-02-12 17:49:22,766 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/46난중일기.pdf
+2025-02-12 17:49:22,911 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/47징비록.pdf src_md5sum:47b2a7a8efc34d1ca2094415f6a973fe
+2025-02-12 17:49:22,911 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/47징비록.pdf
+2025-02-12 17:49:23,040 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/48쇄미록1.pdf src_md5sum:96b08759372b4acea8440077f38fa17d
+2025-02-12 17:49:23,040 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/48쇄미록1.pdf
+2025-02-12 17:49:23,131 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/49쇄미록2.pdf src_md5sum:d6ef925f3f136a5e0c4408bf8c5a573e
+2025-02-12 17:49:23,131 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/49쇄미록2.pdf
+2025-02-12 17:49:23,224 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/51열자.pdf src_md5sum:1fde6f5602ca985bf3d6e3444ebe3bc8
+2025-02-12 17:49:23,224 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/51열자.pdf
+2025-02-12 17:49:23,313 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/52바가바드.pdf src_md5sum:21d389af5c6794e65a9cee8765429ac0
+2025-02-12 17:49:23,313 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/52바가바드.pdf
+2025-02-12 17:49:23,642 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/53젊은베르테르의슬픔.pdf src_md5sum:7c6833dec6516d9072037c8ad75f70ff
+2025-02-12 17:49:23,642 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/53젊은베르테르의슬픔.pdf
+2025-02-12 17:49:24,010 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/54산해경.pdf src_md5sum:bb663d0139a3f4b623d31b21d0520738
+2025-02-12 17:49:24,010 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/54산해경.pdf
+2025-02-12 17:49:24,119 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/55박물지.pdf src_md5sum:1350ebbe62bb40ce5d9ad6537ff29f03
+2025-02-12 17:49:24,119 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/55박물지.pdf
+2025-02-12 17:49:24,262 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/5한글맹자.pdf src_md5sum:1592c1497ada63027eeb29274eb5f7ae
+2025-02-12 17:49:24,262 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/5한글맹자.pdf
+2025-02-12 17:49:24,367 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/62대당서역기.pdf src_md5sum:32c78aad15831d873b22ace185e6ae25
+2025-02-12 17:49:24,367 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/62대당서역기.pdf
+2025-02-12 17:49:24,543 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/63손자병법.pdf src_md5sum:c970930c82cad5767d966f551313b9cf
+2025-02-12 17:49:24,543 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/63손자병법.pdf
+2025-02-12 17:49:24,628 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/64오자병법.pdf src_md5sum:276c599db79bd62e730d0836064b16b2
+2025-02-12 17:49:24,628 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/64오자병법.pdf
+2025-02-12 17:49:24,710 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/66포화.pdf src_md5sum:6e6dce408ac9848e1795606009970d8e
+2025-02-12 17:49:24,711 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/66포화.pdf
+2025-02-12 17:49:24,795 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/68문심조룡.pdf src_md5sum:c1ff412649aa3e813b46436bf72229cc
+2025-02-12 17:49:24,795 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/68문심조룡.pdf
+2025-02-12 17:49:24,872 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/69시학데아니마.pdf src_md5sum:8ac2a797ae39a39767800a56dca7773c
+2025-02-12 17:49:24,872 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/69시학데아니마.pdf
+2025-02-12 17:49:24,945 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/6소크라테스의변명외.pdf src_md5sum:22b02606fff697f4d40cdb9d24f3f3e2
+2025-02-12 17:49:24,946 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/6소크라테스의변명외.pdf
+2025-02-12 17:49:25,042 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/70주홍글씨.pdf src_md5sum:6faf40f155b4adf1dda0eda24579a46c
+2025-02-12 17:49:25,042 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/70주홍글씨.pdf
+2025-02-12 17:49:25,228 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/71지봉유설1.pdf src_md5sum:588222985b1bae58682ed05df441d7fe
+2025-02-12 17:49:25,228 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/71지봉유설1.pdf
+2025-02-12 17:49:25,434 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/72지봉유설2.pdf src_md5sum:c4767dc2d586d3d927898203ca5bb66f
+2025-02-12 17:49:25,434 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/72지봉유설2.pdf
+2025-02-12 17:49:25,575 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/73종의기원.pdf src_md5sum:fb17a6afced7588eb832c119972cb2bf
+2025-02-12 17:49:25,575 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/73종의기원.pdf
+2025-02-12 17:49:25,771 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/74비글호항해기.pdf src_md5sum:7d6387f4b545d6f46dd72ebdd44f85fc
+2025-02-12 17:49:25,771 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/74비글호항해기.pdf
+2025-02-12 17:49:25,838 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/7유토피아.pdf src_md5sum:55d9aadca08c812a07f24058812e0666
+2025-02-12 17:49:25,838 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/7유토피아.pdf
+2025-02-12 17:49:25,921 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/8중용대학.pdf src_md5sum:b7f2f1eecd6b462c754d0b6755189dea
+2025-02-12 17:49:25,921 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/8중용대학.pdf
+2025-02-12 17:49:26,033 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/9팡세.pdf src_md5sum:fc8c4b834fe02637afba6e2138653c4a
+2025-02-12 17:49:26,033 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/올재고전/9팡세.pdf

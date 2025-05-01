@@ -1,0 +1,35 @@
+2025-02-12 17:40:23,630 - INFO - dryrun: False /Volumes/Macintosh HD/Mega-TC-archive/유시민 /Volumes/Mega Archive/유시민
+2025-02-12 17:40:24,180 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 국가란 무엇인가 - 유시민.epub src_md5sum:a670449883c07c6a3332b6da12a296c1
+2025-02-12 17:40:24,181 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 국가란 무엇인가 - 유시민.epub
+2025-02-12 17:40:24,392 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 그가 그립다 - 유시민, 서민 외.epub src_md5sum:37d8b2ec2a316d0942224ac2e141d5c7
+2025-02-12 17:40:24,392 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 그가 그립다 - 유시민, 서민 외.epub
+2025-02-12 17:40:24,866 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 나의 한국현대사 - 유시민.epub src_md5sum:caa124907d3a9d2a3d0ef8138fd182f3
+2025-02-12 17:40:24,866 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 나의 한국현대사 - 유시민.epub
+2025-02-12 17:40:25,182 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 노무현 김정일의 246분 - 유시민.epub src_md5sum:87d4a86c0cdccd033cbe2579ef7484cb
+2025-02-12 17:40:25,182 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 노무현 김정일의 246분 - 유시민.epub
+2025-02-12 17:40:25,412 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 대한민국 개조론 - 유시민.epub src_md5sum:3faf9f69a81e1c6baf048bcd4bf52660
+2025-02-12 17:40:25,413 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 대한민국 개조론 - 유시민.epub
+2025-02-12 17:40:25,811 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 생각해봤어 - 노회찬, 유시민, 진중권.epub src_md5sum:83d354d24b5c24373c4cdb0dafdfa6f7
+2025-02-12 17:40:25,811 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 생각해봤어 - 노회찬, 유시민, 진중권.epub
+2025-02-12 17:40:25,997 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 어떻게 살 것인가 - 유시민.epub src_md5sum:3e683988fd8864609175c3a5c82d8e41
+2025-02-12 17:40:25,997 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 어떻게 살 것인가 - 유시민.epub
+2025-02-12 17:40:26,417 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 역사의 역사 - 유시민.epub src_md5sum:a4e9c0d2a3e4eb63f09e04e1a030a31b
+2025-02-12 17:40:26,418 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 역사의 역사 - 유시민.epub
+2025-02-12 17:40:27,042 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 운명이다 - 노무현, 유시민.epub src_md5sum:97455dcdc6730ee9b912521c3ee632b4
+2025-02-12 17:40:27,042 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 운명이다 - 노무현, 유시민.epub
+2025-02-12 17:40:28,198 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 유럽 도시 기행 1권 - 유시민.epub src_md5sum:d19546c9e294cf3f649a1f5fc25f1d4c
+2025-02-12 17:40:28,198 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 유럽 도시 기행 1권 - 유시민.epub
+2025-02-12 17:40:28,446 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 유시민의 경제학 카페 - 유시민.epub src_md5sum:0b6c43d4e3591e75a8f168427e5f5b87
+2025-02-12 17:40:28,446 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 유시민의 경제학 카페 - 유시민.epub
+2025-02-12 17:40:28,709 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 유시민의 글쓰기 특강 - 유시민.epub src_md5sum:b0bfac7a62dfc9dd0a1f7bcc1370d7eb
+2025-02-12 17:40:28,709 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 유시민의 글쓰기 특강 - 유시민.epub
+2025-02-12 17:40:28,958 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 유시민의 논술 특강 - 유시민.epub src_md5sum:7261df27ff4a33bed319ab91c6491a09
+2025-02-12 17:40:28,958 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 유시민의 논술 특강 - 유시민.epub
+2025-02-12 17:40:29,110 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 유시민의 항소이유서 - 유시민.epub src_md5sum:192eebab62874da7c60451e992efbd04
+2025-02-12 17:40:29,110 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 유시민의 항소이유서 - 유시민.epub
+2025-02-12 17:40:29,719 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 청춘의 독서 - 유시민.epub src_md5sum:28d21d202040de444ab87528f25a25d0
+2025-02-12 17:40:29,719 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 청춘의 독서 - 유시민.epub
+2025-02-12 17:40:30,949 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 표현의 기술 - 유시민, 정훈이.epub src_md5sum:f0457ab81be317053e2b97dd6072d3ac
+2025-02-12 17:40:30,949 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 표현의 기술 - 유시민, 정훈이.epub
+2025-02-12 17:40:31,214 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 후불제 민주주의 - 유시민.epub src_md5sum:4e3f025b36d94e6354515405efc30dd7
+2025-02-12 17:40:31,215 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/유시민/[공금] 후불제 민주주의 - 유시민.epub

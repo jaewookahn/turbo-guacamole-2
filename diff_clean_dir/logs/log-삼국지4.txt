@@ -1,0 +1,11 @@
+2025-02-12 17:48:06,909 - INFO - dryrun: False /Volumes/Macintosh HD/Mega-TC-archive/삼국지4 /Volumes/Mega Archive/삼국지4
+2025-02-12 17:48:07,543 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/삼국지4/뒤집어지는 삼국지 [01-05] [完].zip src_md5sum:22bbe71a7d30f20e9ac920e11df7110a
+2025-02-12 17:48:07,543 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/삼국지4/뒤집어지는 삼국지 [01-05] [完].zip
+2025-02-12 17:48:14,404 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/삼국지4/요시카와 에이지 삼국지.zip src_md5sum:882b0cf40a406a8851c0c4145bb2fff3
+2025-02-12 17:48:14,404 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/삼국지4/요시카와 에이지 삼국지.zip
+2025-02-12 17:48:45,414 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/삼국지4/이문열 이희재 만화삼국지.zip src_md5sum:f2e7421fda366b22ffc1a8ef23707da1
+2025-02-12 17:48:45,414 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/삼국지4/이문열 이희재 만화삼국지.zip
+2025-02-12 17:48:45,642 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/삼국지4/이문열-삼국지.zip src_md5sum:4b3c7157cf4b3f19b54b6e2cfbd12194
+2025-02-12 17:48:45,642 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/삼국지4/이문열-삼국지.zip
+2025-02-12 17:48:52,245 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/삼국지4/청소년 삼국지.zip src_md5sum:05b82cb174994ee08ac58bd821650e79
+2025-02-12 17:48:52,245 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/삼국지4/청소년 삼국지.zip

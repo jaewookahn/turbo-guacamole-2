@@ -1,0 +1,15 @@
+2025-02-12 17:48:52,391 - INFO - dryrun: False /Volumes/Macintosh HD/Mega-TC-archive/삼국지1 /Volumes/Mega Archive/삼국지1
+2025-02-12 17:48:53,963 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/[박봉성] 삼국지 1부 (1~07完結).zip src_md5sum:15deaae701ee70c7e6444f368efdd87f
+2025-02-12 17:48:53,964 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/[박봉성] 삼국지 1부 (1~07完結).zip
+2025-02-12 17:48:57,165 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/[박봉성] 삼국지 2부 (1~13完結).zip src_md5sum:0e024a372535d8438e1cf87cdaa60db4
+2025-02-12 17:48:57,165 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/[박봉성] 삼국지 2부 (1~13完結).zip
+2025-02-12 17:49:17,999 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/김구용 삼국지연의.zip src_md5sum:738054f88a33839ace55f510a0399e71
+2025-02-12 17:49:17,999 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/김구용 삼국지연의.zip
+2025-02-12 17:49:18,112 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/김진철-거꾸로_읽는_삼국지.zip src_md5sum:5ca0f22ec0a7b4713193aab71f60a7b5
+2025-02-12 17:49:18,112 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/김진철-거꾸로_읽는_삼국지.zip
+2025-02-12 17:49:18,180 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/김홍신평역-삼국지.zip src_md5sum:be7ad4f4eb751ee88d474186255e3b13
+2025-02-12 17:49:18,180 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/김홍신평역-삼국지.zip
+2025-02-12 17:49:18,251 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/나관중-삼국지.zip src_md5sum:9b07dc04690e7281642342dc52017ad7
+2025-02-12 17:49:18,251 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/나관중-삼국지.zip
+2025-02-12 17:49:18,637 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/삼국지 정사.zip src_md5sum:2bbdee9f47db157f0b990ad10288b55f
+2025-02-12 17:49:18,637 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/삼국지1/삼국지 정사.zip

@@ -1,0 +1,16 @@
+2025-02-12 17:51:54,260 - INFO - dryrun: False /Volumes/Macintosh HD/Mega-TC-archive/[carmen] /Volumes/Mega Archive/[carmen]
+2025-02-12 17:51:54,295 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/[엘러리 퀸] 재앙의 거리.epub src_md5sum:a7a245a2381d6af4a8085c9f0b08f861
+2025-02-12 17:51:54,295 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/[엘러리 퀸] 재앙의 거리.epub
+2025-02-12 17:51:54,305 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/test.txt src_md5sum:ba1f2511fc30423bdbb183fe33f3dd0f
+2025-02-12 17:51:54,305 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/test.txt
+2025-02-12 17:51:54,313 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/아서 코난 도일-01. 보헤미아의 스캔들 (수정판) Ver1.0.epub src_md5sum:1a915309ee11fc8f97d2cf837e4c7672
+2025-02-12 17:51:54,313 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/아서 코난 도일-01. 보헤미아의 스캔들 (수정판) Ver1.0.epub
+2025-02-12 17:51:54,316 - ERROR - Checksum error: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/test/test.txt /Volumes/Mega Archive/[carmen]/test/test.txt
+2025-02-12 17:51:54,320 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-02. 빨간머리 연맹 (수정판) Ver1.0.epub src_md5sum:0a5fed82552f52ded1c82304ea8dc756
+2025-02-12 17:51:54,320 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-02. 빨간머리 연맹 (수정판) Ver1.0.epub
+2025-02-12 17:51:54,825 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-빨간머리 연맹.rar src_md5sum:31003cea1e170999e870c3e0d015605e
+2025-02-12 17:51:54,825 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-빨간머리 연맹.rar
+2025-02-12 17:51:54,845 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건 (수정판) Ver1.0.epub src_md5sum:d804d5901ed3ba271cb394d19651cc27
+2025-02-12 17:51:54,845 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건 (수정판) Ver1.0.epub
+2025-02-12 17:51:55,033 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건.mp3 src_md5sum:c5772f133bf2512529a20260c3631650
+2025-02-12 17:51:55,034 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건.mp3

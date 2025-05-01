@@ -1,0 +1,15 @@
+2025-02-12 17:14:21,880 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/[엘러리 퀸] 재앙의 거리.epub
+2025-02-12 17:14:21,881 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/[엘러리 퀸] 재앙의 거리.epub
+2025-02-12 17:14:21,884 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/test.txt
+2025-02-12 17:14:21,884 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/test.txt
+2025-02-12 17:14:21,889 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/아서 코난 도일-01. 보헤미아의 스캔들 (수정판) Ver1.0.epub
+2025-02-12 17:14:21,889 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/아서 코난 도일-01. 보헤미아의 스캔들 (수정판) Ver1.0.epub
+2025-02-12 17:14:21,893 - ERROR - Checksum error: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/test/test.txt /Volumes/Mega Archive/[carmen]/test/test.txt
+2025-02-12 17:14:21,898 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-02. 빨간머리 연맹 (수정판) Ver1.0.epub
+2025-02-12 17:14:21,898 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-02. 빨간머리 연맹 (수정판) Ver1.0.epub
+2025-02-12 17:14:22,390 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-빨간머리 연맹.rar
+2025-02-12 17:14:22,390 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-33d70c/아서 코난 도일-빨간머리 연맹.rar
+2025-02-12 17:14:22,397 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건 (수정판) Ver1.0.epub
+2025-02-12 17:14:22,397 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건 (수정판) Ver1.0.epub
+2025-02-12 17:14:22,579 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건.mp3
+2025-02-12 17:14:22,579 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/[carmen]/wetransfer-b5e410/애거서 크리스티-잃어버린 유언장 사건.mp3

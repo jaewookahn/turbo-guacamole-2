@@ -1,0 +1,39 @@
+2025-02-12 17:50:30,362 - INFO - dryrun: False /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르 /Volumes/Mega Archive/베르나르 베르베르
+2025-02-12 17:50:30,405 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 개미 1-3(t+ep)@가림토.zip src_md5sum:4dcc313be875c42b2c0ddcf3e367fed6
+2025-02-12 17:50:30,405 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 개미 1-3(t+ep)@가림토.zip
+2025-02-12 17:50:30,429 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 나무.txt src_md5sum:202055f1ab718a6a69d4922122713719
+2025-02-12 17:50:30,429 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 나무.txt
+2025-02-12 17:50:30,438 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 뇌 1-2(t+ep)@가림토.zip src_md5sum:f0ba68f0edaaac48ecf1e069c94a2965
+2025-02-12 17:50:30,438 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 뇌 1-2(t+ep)@가림토.zip
+2025-02-12 17:50:30,444 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 상대적이며 절대적인 지식의 백과사전(t+ep)@가림토.zip src_md5sum:8a4ede0b00cbe92d91bdb336d1b5d178
+2025-02-12 17:50:30,445 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 상대적이며 절대적인 지식의 백과사전(t+ep)@가림토.zip
+2025-02-12 17:50:30,564 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 상상력 사전.pdf src_md5sum:b093c88b8a67dd9c9b78a927e114ec24
+2025-02-12 17:50:30,565 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 상상력 사전.pdf
+2025-02-12 17:50:30,578 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 신 1-6 텍.zip src_md5sum:1be75bf2713d689b18ce8605325a53c1
+2025-02-12 17:50:30,578 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 신 1-6 텍.zip
+2025-02-12 17:50:30,584 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 여행의 책(t+ep)@가림토.zip src_md5sum:83a7b4975bf7b5c860b5f1f56557d088
+2025-02-12 17:50:30,584 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 여행의 책(t+ep)@가림토.zip
+2025-02-12 17:50:30,595 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 타나토노트 1-2(t+ep)@가림토.zip src_md5sum:4af1b19b932e9db38b5b656dead1dd4c
+2025-02-12 17:50:30,595 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 타나토노트 1-2(t+ep)@가림토.zip
+2025-02-12 17:50:30,601 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 파피용 1-2 텍.zip src_md5sum:b77798089ccf5845db99fd44f962cec2
+2025-02-12 17:50:30,601 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/[베르나르 베르베르] 파피용 1-2 텍.zip
+2025-02-12 17:50:30,718 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/[베르나르 베르베르] 제 3인류 1.zip src_md5sum:227b3338a8497074fcc715cc5477c75a
+2025-02-12 17:50:30,718 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/[베르나르 베르베르] 제 3인류 1.zip
+2025-02-12 17:50:30,811 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/[베르나르 베르베르] 제 3인류 2.zip src_md5sum:e7f16c9641f577ccc3fcda6814550163
+2025-02-12 17:50:30,811 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/[베르나르 베르베르] 제 3인류 2.zip
+2025-02-12 17:50:30,889 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/[베르나르 베르베르] 제 3인류 3.zip src_md5sum:cfca9ad5b238fbdba6b806700ed239f9
+2025-02-12 17:50:30,889 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/[베르나르 베르베르] 제 3인류 3.zip
+2025-02-12 17:50:30,963 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/[베르나르 베르베르] 제 3인류 4.zip src_md5sum:30a56be8f670b83289a96e6d141d49cd
+2025-02-12 17:50:30,963 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/[베르나르 베르베르] 제 3인류 4.zip
+2025-02-12 17:50:31,058 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/[베르나르 베르베르] 제 3인류 5.zip src_md5sum:d398fba1362c3e827ea19310e98f5bbb
+2025-02-12 17:50:31,058 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/[베르나르 베르베르] 제 3인류 5.zip
+2025-02-12 17:50:31,152 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/[베르나르 베르베르] 제 3인류 6 完.zip src_md5sum:a0c49430e2fedb8e4fa43c49a5c2b603
+2025-02-12 17:50:31,152 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/[베르나르 베르베르] 제 3인류 6 完.zip
+2025-02-12 17:50:31,228 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/베르나르 베르베르 - 카산드라의 거울 1.epub src_md5sum:ccfd09a0e3cab8e40b32b2f6cf3b0cbf
+2025-02-12 17:50:31,228 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/베르나르 베르베르 - 카산드라의 거울 1.epub
+2025-02-12 17:50:31,301 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/베르나르 베르베르 - 카산드라의 거울 2.epub src_md5sum:b6169234bcc1c0b5bfaaf7598f877947
+2025-02-12 17:50:31,301 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/베르나르 베르베르 - 카산드라의 거울 2.epub
+2025-02-12 17:50:31,461 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/웃음 01 [베르나르 베르베르].zip src_md5sum:0afe5674e8f390e7f2aea5ac103f9af8
+2025-02-12 17:50:31,461 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/웃음 01 [베르나르 베르베르].zip
+2025-02-12 17:50:31,627 - INFO - Identical file found: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/웃음 02 [베르나르 베르베르].zip src_md5sum:fca67490cbde19cec3c214144b281f99
+2025-02-12 17:50:31,628 - INFO - Deleting identical file: /Volumes/Macintosh HD/Mega-TC-archive/베르나르 베르베르/삭제가능/웃음 02 [베르나르 베르베르].zip
