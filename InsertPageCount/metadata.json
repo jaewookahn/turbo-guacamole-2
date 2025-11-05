@@ -1,0 +1,11 @@
+{
+    "name": "Insert Page Count",
+    "version": "1.0.0",
+    "minimum_calibre_version": "5.0",
+    "author": "Your Name",
+    "description": "A plugin to insert the page count into the metadata of a selected book.",
+    "license": "GPL v3",
+    "supported_platforms": ["windows", "osx", "linux"],
+    "type": "interface",
+    "actual_plugin": "action.py"
+}
